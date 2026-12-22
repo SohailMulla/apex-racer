@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/apex-racer-banner.png" alt="Apex GP" width="100%" />
+</div>
+
 # Apex GP
 
 A top-down arcade racer that runs in the browser. Built with Next.js (App Router) and React, rendered on a 2D canvas. No game engine and no external assets: the track, the cars and the sound are all generated in code.
@@ -5,6 +9,8 @@ A top-down arcade racer that runs in the browser. Built with Next.js (App Router
 Four laps against five AI rivals on a closed circuit with a long straight, a set of esses and one tight hairpin.
 
 Play it: https://sohailmulla.github.io/apex-racer/
+
+![Apex GP, lap 1 of 4, six cars on the grid](assets/apex-racer-shot.png)
 
 ## Run it locally
 
